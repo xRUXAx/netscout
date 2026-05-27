@@ -1,0 +1,7 @@
+# Required
+rich>=13.0.0
+
+# Optional but recommended — improves printer scan and network detection
+# pip install pysnmp netifaces
+# pysnmp>=6.0.0
+# netifaces>=0.11.0
